@@ -1,0 +1,113 @@
+body{
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+}
+
+/* left jump menu */
+#jumpMenu{
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 15%;
+  min-width: 160px;
+  height: 100vh;
+  background: #d4a11f;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+#jumpMenu h2{
+  margin: 10px 0 20px 0;
+  font-size: 28px;
+}
+
+#jumpMenu a{
+  display: block;
+  margin: 14px 0;
+  color: blue;
+}
+
+/* main area */
+main{
+  margin-left: 15%;
+  padding-top: 130px; /* space for fixed header */
+  box-sizing: border-box;
+}
+
+/* fixed header bar */
+main > header{
+  position: fixed;
+  top: 0;
+  left: 15%;
+  width: calc(100% - 15%);
+  background: red;
+  text-align: center;
+  padding: 10px 0 0 0;
+  box-sizing: border-box;
+}
+
+main > header p{
+  margin: 10px 0;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+main > header nav{
+  background: black;
+  padding: 10px 0;
+}
+
+main > header nav button{
+  background: blue;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  margin: 0 10px;
+  font-size: 16px;
+}
+
+/* page title */
+h1{
+  text-align: center;
+  font-size: 44px;
+  margin: 20px 0;
+}
+
+/* articles layout */
+#container{
+  width: 95%;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 35px;
+}
+
+article{
+  width: 300px;
+}
+
+article h2{
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* "thank you" box */
+#thanks{
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  background: #8ec8f0;
+  border: 1px solid #000;
+  padding: 20px 25px;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+/* footer a little normal */
+footer{
+  margin: 40px auto;
+  width: 95%;
+  padding-bottom: 40px;
+}
